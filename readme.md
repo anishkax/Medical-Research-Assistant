@@ -374,11 +374,3 @@ This project is licensed under the MIT License. You are free to use, modify, and
         
 
 ----------
-
-
-### A Note of Thanks
-
-**Thank you so much for checking out the Medical Research Assistant!** I genuinely appreciate you taking the time to explore this personal project of mine. If you come up with new ideas, spot any bugs, or want to help make it better, feel free to open an issue or submit a pull request on GitHub—I’d absolutely love your feedback and collaboration.
-
-I hope it sparks your curiosity, helps you learn more about medical topics, and leads you to the right places for further research. Thanks again, and happy exploring!
-
